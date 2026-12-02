@@ -1,0 +1,7 @@
+nonogram-solver-01-run-20261202-kit/
+kit.tar.gz
+kit-manifest.json
+tmp/
+out/
+node_modules/
+.DS_Store
